@@ -1,5 +1,11 @@
-## Hi there 👋
-howare you
+Hello Team,
+--------ABOUt Me------
+🔧 Basic ECE, IoT, and electronics knowledge
+💻 Good at learning and troubleshooting tech issues
+🚀 Proactive in applying for internships and opportunities
+📧 Improving professional communication skills
+🧩 Practical problem-solving mindset
+📚 Willing to learn new technologies independently
 <!--
 **projectlocation/projectlocation** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
