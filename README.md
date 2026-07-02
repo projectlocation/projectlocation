@@ -1,5 +1,5 @@
 Hello Team,
---------ABOUt Me------
+ABOUt Me
 🔧 Basic ECE, IoT, and electronics knowledge
 💻 Good at learning and troubleshooting tech issues
 🚀 Proactive in applying for internships and opportunities
