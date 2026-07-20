@@ -1,22 +1,8 @@
-Hello Team,
-ABOUt Me
-🔧 Basic ECE, IoT, and electronics knowledge
-💻 Good at learning and troubleshooting tech issues
-🚀 Proactive in applying for internships and opportunities
-📧 Improving professional communication skills
-🧩 Practical problem-solving mindset
-📚 Willing to learn new technologies independently
-<!--
-**projectlocation/projectlocation** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👋 Hi, I'm Lalith Aditya!
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🏢 **Current Role:** IoT Testing Lead at **L&T Construction** (Chennai)
+- 🎓 **Education:** MITS Madanapalle
+- 🛠️ **Core Tech Stack:** Python, Machine Learning, IoT Systems Testing, MATLAB, Power Automate, PowerShell
+- 🚁 **Key Projects:** Custom Hardware & Software Drone Development
+- 📍 **Location:** Chennai, India
+- 📫 **Let's Connect:** [LinkedIn](your-linkedin-url) | [Email](mailto:Lalithadithya1572.com)
